@@ -6,7 +6,7 @@ A simple Support Ticket Management System built with Node.js, Express.js, MongoD
 
 1. Go to backend folder:
 
-```bash
+```bash 
 cd backend
 ```
 
